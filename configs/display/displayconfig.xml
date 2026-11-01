@@ -110,6 +110,25 @@
         <darkeningLightDebounceIdleMillis>-1</darkeningLightDebounceIdleMillis>
     </autoBrightness>
 
+    <displayBrightnessChangeThresholds>
+        <brighteningThresholds>
+            <brightnessThresholdPoints>
+                <brightnessThresholdPoint>
+                    <threshold>0</threshold>
+                    <percentage>30</percentage>
+                </brightnessThresholdPoint>
+            </brightnessThresholdPoints>
+        </brighteningThresholds>
+        <darkeningThresholds>
+            <brightnessThresholdPoints>
+                <brightnessThresholdPoint>
+                    <threshold>0</threshold>
+                    <percentage>15</percentage>
+                </brightnessThresholdPoint>
+            </brightnessThresholdPoints>
+        </darkeningThresholds>
+    </displayBrightnessChangeThresholds>
+
     <hdrBrightnessConfig>
         <brightnessMap>
         </brightnessMap>
