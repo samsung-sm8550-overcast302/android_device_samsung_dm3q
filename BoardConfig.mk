@@ -12,7 +12,7 @@ DEVICE_PATH := device/samsung/dm3q
 TARGET_OTA_ASSERT_DEVICE := dm3q
 
 # Display
-TARGET_SCREEN_DENSITY := 450
+TARGET_SCREEN_DENSITY := 600
 
 # Kernel
 TARGET_KERNEL_CONFIG := dm3q_defconfig
