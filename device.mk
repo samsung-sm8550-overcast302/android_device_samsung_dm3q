@@ -21,9 +21,8 @@ TARGET_SCREEN_WIDTH := 1080
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947093241269891.xml
 
-# FlipFlap
-PRODUCT_PACKAGES += \
-    FlipFlap
+# FlipFlap disabled for PixelOS: depends on lineage-sdk
+# (org.lineageos.platform.internal), which is not in the PixelOS tree.
 
 # Init
 PRODUCT_PACKAGES += \
@@ -36,7 +35,6 @@ PRODUCT_SOONG_NAMESPACES += \
 # Overlays
 PRODUCT_PACKAGES += \
     ApertureResDm3q \
-    FlipFlapResDm3q \
     FrameworksResDm3q \
     LineageResDm3q \
     SettingsProviderResDm3q \
